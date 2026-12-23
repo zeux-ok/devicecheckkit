@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devicecheckkit.examphotokit.workers.dev/sitemap.xml
