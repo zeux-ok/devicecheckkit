@@ -166,16 +166,18 @@ export function WaterEjectTool() {
     }
   }, [isRunning, mode, manualFreq, drawIdleWave]);
 
-  useEffect(() => {
+    useEffect(() => {
     const onResize = () => {
       if (!isRunning) drawIdleWave();
     };
     window.addEventListener('resize', onResize);
-    return () => {
-      window.removeEventListener('resize', onResize);
-      stopAudio(false);
-    };
-  }, [drawIdleWave, isRunning, stopAudio]);
+    return () => window.removeEventListener('resize', onResize);
+  }, [drawIdleWave, isRunning]);
+
+  useEffect(() => {
+    return () => stopAudio(false);
+  }, [stopAudio]);
+  
 
   const startAudio = useCallback(async () => {
     stopAudio(false);
