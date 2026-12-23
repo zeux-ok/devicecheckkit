@@ -1,0 +1,6 @@
+{
+  "name": "DeviceCheckKit",
+  "description": "Speaker Water Ejector, Dead Pixel Test, Mic & 120Hz Screen Checker 2027. 100% client-side phone and hardware diagnostic suite running locally in your browser.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
